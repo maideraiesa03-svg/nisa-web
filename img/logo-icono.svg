@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">Símbolo NISA</title>
+  <rect width="160" height="160" fill="#2F4A85"/>
+<defs><clipPath id="icon-mark-clip"><path d="M0 0H126V123L63 94L0 123Z"/></clipPath></defs>
+<g transform="translate(17.00 3.00) scale(1.00)">
+  <g clip-path="url(#icon-mark-clip)"><path d="M6.82 130.00 L6.82 1.15 L19.69 1.15 L46.52 87.20 L46.52 1.15 L58.85 1.15 L58.85 130.00 L45.54 130.00 L19.14 45.98 L19.14 130.00 Z M66.71 130.00 L66.71 1.15 L79.59 1.15 L106.42 87.20 L106.42 1.15 L118.75 1.15 L118.75 130.00 L105.44 130.00 L79.04 45.98 L79.04 130.00 Z" fill="#FFFFFF"/></g>
+  <path d="M63 99L126 126L63 153L0 126Z" fill="#C9CDD3"/>
+</g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
+  <rect width="640" height="420" fill="#f1eee8"/>
+  <path d="M0 0h640v282H0z" fill="#e7eeed"/>
+  <path d="M0 282h640v138H0z" fill="#d4c8b7"/>
+  <path d="M0 282h640" stroke="#fff" stroke-width="9"/>
+  <rect x="70" y="64" width="205" height="154" rx="5" fill="#b7d5da" stroke="#fff" stroke-width="13"/>
+  <path d="M172 64v154M70 140h205" stroke="#fff" stroke-width="9"/>
+  <rect x="363" y="93" width="179" height="189" rx="4" fill="#d6b38d"/>
+  <path d="M386 119h133v124H386z" fill="#f4eadb"/>
+  <path d="M444 119v124m-58-62h133" stroke="#d6b38d" stroke-width="7"/>
+  <path d="M101 282v-29h118v29" fill="#fff"/>
+  <rect x="80" y="243" width="156" height="62" rx="12" fill="#fff"/>
+  <rect x="96" y="227" width="58" height="26" rx="9" fill="#f7f8f6"/>
+  <path d="M112 305v44m91-44v44" stroke="#9d927f" stroke-width="9"/>
+  <path d="M297 342h277" stroke="#a79782" stroke-width="7"/>
+  <circle cx="300" cy="245" r="17" fill="#e8ad76"/>
+  <path d="M300 228c-15-20-32-14-35 2 13 8 25 7 35-2zm0 0c15-20 32-14 35 2-13 8-25 7-35-2z" fill="#729778"/>
+</svg>
